@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FWI Prediction</title>
+  </head>
+
+  <body>
+    <h1>FWI Prediction</h1>
+
+    <form action="{{ url_for('predict_datapoint') }}" method="post">
+      <input
+        type="text"
+        name="temperature"
+        placeholder="Temperature"
+        required="required"
+      />
+      <br /><br />
+
+      <input type="text" name="rh" placeholder="RH" required="required" />
+      <br /><br />
+
+      <input type="text" name="ws" placeholder="WS" required="required" />
+      <br /><br />
+
+      <input type="text" name="rain" placeholder="Rain" required="required" />
+      <br /><br />
+
+      <input type="text" name="ffmc" placeholder="FFMC" required="required" />
+      <br /><br />
+
+      <input type="text" name="dmc" placeholder="DMC" required="required" />
+      <br /><br />
+
+      <input type="text" name="isi" placeholder="ISI" required="required" />
+      <br /><br />
+
+      <input
+        type="text"
+        name="classes"
+        placeholder="Classes"
+        required="required"
+      />
+      <br /><br />
+
+      <input
+        type="text"
+        name="region"
+        placeholder="Region"
+        required="required"
+      />
+      <br /><br />
+
+      <button type="submit" class="btn btn-primary btn-block btn-large">
+        Predict
+      </button>
+    </form>
+    <h2>THE FWI PREDICTION IS: {{ results }}</h2>
+  </body>
+</html>
